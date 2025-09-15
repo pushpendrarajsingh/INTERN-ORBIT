@@ -1,2 +1,2 @@
-# INTERN-ORBIT
-Web Development (Frontend) tasks (level 1)
+# OIB-SIP
+Web Development and Designing tasks (level 1)
